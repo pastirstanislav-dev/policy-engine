@@ -1,0 +1,5 @@
+com.evolveum.policyengine
+com.evolveum.policyengine.controller
+com.evolveum.policyengine.model
+com.evolveum.policyengine.policies
+com.evolveum.policyengine.service
